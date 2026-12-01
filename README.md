@@ -12,7 +12,7 @@
 ### Week 8: Scope, task lists and cuts
 | Sections | Entry |
 | ----------- | ----------- |
-|Goal for the week | Finish and test my prototype |
+|Goal for the week | Finish and Test My Prototype |
 |What I built | I  have made almost 2 parkour rooms for the prototype. Also put in arrows to help guide in what direction the room is moving and which exit to take for each place.|
 | What went wrong, and how I fixed it | Because of the orientation of the rooms when building, the second parkour room became much more difficult to make. To aid with that, I have been using the editor and the editor play side by side to keep things aligned |
 | What I decided, and why | I chose to put the first piece of text in the corner of the starting location because I could not make it vissual fit visually anywhere else because of the spinning. |
@@ -21,8 +21,8 @@
 ### Week 9: Game loop
 | Sections | Entry |
 | ----------- | ----------- |
-|Goal for the week | Iteration AND playtesting |
-|What I built | I made it so that the player jumps; the gravity changes so they could jump onto the platforms without needing to increase the jumpZ velocity  |
+|Goal for the week | Iteration and Playtesting |
+|What I built | I made it so that the player jumps; the gravity changes so they could jump onto the platforms without needing to increase the jumpZ velocity.|
 | What went wrong, and how I fixed it | When players tested the game at first, they had no sense of direction as to where to go in the level. So I added a target marker for the platforms. |
 | What I decided, and why |  |
 | Screenshot | Text |
@@ -30,8 +30,8 @@
 ### Week 10: Iterate from playtests
 | Sections | Entry |
 | ----------- | ----------- |
-|Goal for the week | Title |
-|What I built | Text |
+|Goal for the week | Fix Bugs and Iteration |
+|What I built | I added a start and win screen |
 | What went wrong, and how I fixed it | Text |
 | What I decided, and why | Text |
 | Screenshot | Text |
@@ -65,9 +65,18 @@
 | 01/12/26 | Tom Dewsnap | week 10 | he found that the jumping felt floaty, which made him miss some of his jumps |  I changed the Gravity to be higher | yes |
 | 01/12/26 | Megan Hardy | week 10 | She liked the concept but found the jump to be off-putting because of the speed and floatiness of it |  I changed the max acceleration to be lower | yes |
 | 01/12/26 | Harry Rammell | week 10 | he liked the idea but found the jump to be difficult because of the floatiness of it | I put the gravity back to default and increased the jumpZ velocity | yes |
-| 01/12/26 | Connor Vobes | week 10 | he found the parkour to be smart and good, but the jumping was too fast, making it difficult. Also, he said that the last room needed some guidance, which was lacking in comparison to the other rooms | text | text |
-| 01/12/26 | Text | week 10 | text | text | text |
-| 01/12/26 | Text | week 10 | text | text | text |
+| 01/12/26 | Connor Vobes | week 10 | he found the parkour to be smart and good, but the jumping was too fast, making it difficult. Also, he said that the last room needed some guidance, which was lacking in comparison to the other rooms | I decreased the max acceleration  again to a quarter of the default| yes |
+| 01/12/26 | Charmian Strange | week 10 | She found the game entertaining, but in the final jump of the last room was confused about where to go next | I have separated the decal from the wall so that it is always looking up | no|
+| 01/12/26 | Elliot Green | week 10 | Enjoyed the game, but he did not read and/or take in most of the tips | I added UI tips that pop up as well | text |
+| 01/12/26 | name | week 10 | text | text | text |
+| 01/12/26 | name | week 10 | text | text | text |
+| 01/12/26 | name | week 10 | text | text | text |
+| 01/12/26 | name | week 10 | text | text | text |
+| 01/12/26 | name | week 10 | text | text | text |
+| 01/12/26 | name | week 10 | text | text | text |
+| 01/12/26 | name | week 10 | text | text | text |
+| 01/12/26 | name | week 10 | text | text | text |
+| 01/12/26 | name | week 10 | text | text | text |
 
 
 
