@@ -65,7 +65,7 @@
 | 01/12/26 | Tom Dewsnap | week 10 | he found that the jumping felt floaty, which made him miss some of his jumps |  I changed the Gravity to be higher | yes |
 | 01/12/26 | Megan Hardy | week 10 | She liked the concept but found the jump to be off-putting because of the speed and floatiness of it |  I changed the max acceleration to be lower | yes |
 | 01/12/26 | Harry Rammell | week 10 | he liked the idea but found the jump to be difficult because of the floatiness of it | I put the gravity back to default and increased the jumpZ velocity | yes |
-| 01/12/26 | Text | week 10 | text | text | text |
+| 01/12/26 | Connor Vobes | week 10 | he found the parkour to be smart and good, but the jumping was too fast, making it difficult. Also, he said that the last room needed some guidance, which was lacking in comparison to the other rooms | text | text |
 | 01/12/26 | Text | week 10 | text | text | text |
 | 01/12/26 | Text | week 10 | text | text | text |
 
