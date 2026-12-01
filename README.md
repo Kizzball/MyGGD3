@@ -64,7 +64,7 @@
 | 24/11/26 | Sophie Rogers | week 9 | sensitive keyboard key made slightly annoying to use and control | I changed the jumpZ velocity to be lower | yes |
 | 01/12/26 | Tom Dewsnap | week 10 | he found that the jumping felt floaty, which made him miss some of his jumps |  I changed the Gravity to be higher | yes |
 | 01/12/26 | Megan Hardy | week 10 | She liked the concept but found the jump to be off-putting because of the speed and floatiness of it |  I changed the max acceleration to be lower | yes |
-| 01/12/26 | harry rammell | week 10 | he liked the idea but found the jump to be difficult because of the floatiness of it | I put the gravity back to default and increased the jumpZ velocity | yes |
+| 01/12/26 | Harry Rammell | week 10 | he liked the idea but found the jump to be difficult because of the floatiness of it | I put the gravity back to default and increased the jumpZ velocity | yes |
 | 01/12/26 | Text | week 10 | text | text | text |
 | 01/12/26 | Text | week 10 | text | text | text |
 | 01/12/26 | Text | week 10 | text | text | text |
