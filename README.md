@@ -56,27 +56,27 @@
 | Screenshot | Text |
 
 ## Asset credits
- Date | Tester | Build (& week N0.) | What they did, and where they got stuck  | What I changed | Retested |
+ Date | Tester | Week N0. | What they did, and where they got stuck  | What I changed | Retested |
 | ----------- | ----------- |----------- |----------- |----------- |----------- |
 | 24/11/26 | Liam Lacey | Week 9 |  He had a hard time seeing where to go next in the second parkour room | I have added target marks for where the next block will be | yes |
 | 22/11/26 | Michael Wicks | Week 9 | In the final room, He struggled to find where he was going. When having to get back to the top, he found it a bit tedious having to keep jumping to be able to jump onto a flat platform | fix the targets so they move, add more text to explain the rooms and redefine the starting rings for each room | yes |
-| 24/11/26 | Andrew Jones | week 9 | the first platform had other blocks/hinders his jumping in the game | I moved around the platforms to ease the jump | yes |
-| 24/11/26 | Sophie Rogers | week 9 | sensitive keyboard key made slightly annoying to use and control | I changed the jumpZ velocity to be lower | yes |
-| 01/12/26 | Tom Dewsnap | week 10 | he found that the jumping felt floaty, which made him miss some of his jumps |  I changed the Gravity to be higher | yes |
+| 24/11/26 | Andrew Jones | week 9 | The first platform had other blocks/hinders his jumping in the game | I moved around the platforms to ease the jump | yes |
+| 24/11/26 | Sophie Rogers | week 9 | Sensitive keyboard key made slightly annoying to use and control | I changed the jumpZ velocity to be lower | yes |
+| 01/12/26 | Tom Dewsnap | week 10 | He found that the jumping felt floaty, which made him miss some of his jumps |  I changed the Gravity to be higher | yes |
 | 01/12/26 | Megan Hardy | week 10 | She liked the concept but found the jump to be off-putting because of the speed and floatiness of it |  I changed the max acceleration to be lower | yes |
-| 01/12/26 | Harry Rammell | week 10 | he liked the idea but found the jump to be difficult because of the floatiness of it | I put the gravity back to default and increased the jumpZ velocity | yes |
-| 01/12/26 | Connor Vobes | week 10 | he found the parkour to be smart and good, but the jumping was too fast, making it difficult. Also, he said that the last room needed some guidance, which was lacking in comparison to the other rooms | I decreased the max acceleration  again to a quarter of the default| yes |
+| 01/12/26 | Harry Rammell | week 10 | He liked the idea but found the jump to be difficult because of the floatiness of it | I put the gravity back to default and increased the jumpZ velocity | yes |
+| 01/12/26 | Connor Vobes | week 10 | He found the parkour to be smart and good, but the jumping was too fast, making it difficult. Also, he said that the last room needed some guidance, which was lacking in comparison to the other rooms | I decreased the max acceleration  again to a quarter of the default| yes |
 | 01/12/26 | Charmian Strange | week 10 | She found the game entertaining, but in the final jump of the last room was confused about where to go next | I have separated the decal from the wall so that it is always looking up | no|
 | 01/12/26 | Elliot Green | week 10 | Enjoyed the game, but he did not read and/or take in most of the tips | I added UI tips that pop up as well | text |
-| 01/12/26 | name | week 10 | text | text | text |
-| 01/12/26 | name | week 10 | text | text | text |
-| 01/12/26 | name | week 10 | text | text | text |
-| 01/12/26 | name | week 10 | text | text | text |
-| 01/12/26 | name | week 10 | text | text | text |
-| 01/12/26 | name | week 10 | text | text | text |
-| 01/12/26 | name | week 10 | text | text | text |
-| 01/12/26 | name | week 10 | text | text | text |
-| 01/12/26 | name | week 10 | text | text | text |
+| 08/12/26 | Stuart Evans | week 11 | Really enjoyed the concept but thought that if the tip UI was transparent and stayed for longer  it would improve the game, plus the first not being too clear | I have extended the tip time period, made them slightly transparent and added exit signs to all room doors | text |
+| 08/12/26 | name | week 11 | text | text | text |
+| 08/12/26 | name | week 11 | text | text | text |
+| 08/12/26 | name | week 11 | text | text | text |
+| 08/12/26 | name | week 11 | text | text | text |
+| 08/12/26 | name | week 11 | text | text | text |
+| 08/12/26 | name | week 11 | text | text | text |
+| 08/12/26 | name | week 11 | text | text | text |
+| 08/12/26 | name | week 11 | text | text | text |
 
 
 
